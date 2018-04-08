@@ -16,9 +16,9 @@
 >
 > iface enp7s0 inet static
 >
->       address 192.168.2.1
+>    address 192.168.2.1
 >
->       netmask 255.255.255.0
+>    netmask 255.255.255.0
 
 最后输入`sudo /etc/init.d/networking restart`重启网络.
 
