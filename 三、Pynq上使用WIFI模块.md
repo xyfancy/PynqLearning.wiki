@@ -86,6 +86,8 @@
 
         xilinx@pynq:~$ sudo reboot 
 
+    根据ip,在浏览器输入xxx.xxxx.xxx.xx:9090,访问Jupyter Notebook
+
 
 
 
