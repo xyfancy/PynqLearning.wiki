@@ -1,7 +1,7 @@
 **1.准备**
 
 * SD卡（大于8GB）
-* [映像](files.digilent.com/Products/PYNQ/pynq_z1_v2.1.img.zip)
+* 映像
 * 网线
 
 **2.配置网络**
