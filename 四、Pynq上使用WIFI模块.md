@@ -64,6 +64,11 @@ sudo vi /home/xilinx/wifi_init.sh
 ```
 输入`esc`,输入`:wq`保存并退出
 
+给予可执行权限
+```
+sudo chmod +x /home/xilinx/wifi_init.sh
+```
+
 ### 六、设置开机启动
 
 编辑脚本文件
