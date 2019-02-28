@@ -21,6 +21,6 @@
 
 最后输入`sudo /etc/init.d/networking restart`重启网络.
 
-**3.启动网络编辑器**
+### 三、连接Jupyter Notebook
 
 在浏览器输入：http://192.168.2.99:9090
