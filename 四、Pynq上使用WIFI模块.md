@@ -55,12 +55,17 @@ sudo vi /home/xilinx/wifi_init.sh
 ```
 输入`i`进行编辑，输入以下内容：
 ```
-  # 重命名
+  # rename 
   ip link set wlxe84e065f6521  name wlan0
-  # 启动网卡
+
+  # set up 
   ip link set wlan0 up
-  # 使用wpa_supplicant设置无线网卡
+
+  # config
   wpa_supplicant -Dnl80211 -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf -B
+
+  # service restart
+  service networking restart
 ```
 输入`esc`,输入`:wq`保存并退出
 
