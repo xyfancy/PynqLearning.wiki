@@ -14,6 +14,7 @@
   dmesg
   ```
   该命令输出的最后部分会指出SD卡挂载的结点，如图中挂载的就是sdb
+
   ![dmesg](https://github.com/xyfancy/PynqLearning/blob/master/dmesg.png)
 
 2. 解除挂载
@@ -38,6 +39,7 @@
   * n：创建新分区1，在Last sector中输入+100M，其他的保持默认。
   * n：创建新分区2，全部保持默认。
   * w：写入分区表，保存并退出。
+
   ![fdisk](https://github.com/xyfancy/PynqLearning/blob/master/fdisk.png)
 
 5. 格式化分区
@@ -49,9 +51,9 @@
 
 6. 将镜像写入SD卡
 
-```
-sudo dd bs=4M if=pynq_z2_image_2018_04_24.img of=/dev/sdb
-```
+    ```
+    sudo dd bs=4M if=pynq_z2_image_2018_04_24.img of=/dev/sdb
+    ```
 
 
 
