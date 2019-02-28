@@ -5,9 +5,13 @@
 
 ### 二、配置网络
 
-先用网线连接板子和电脑，由于使用的是Ubuntu16.04LTS，所以先在终端输入`ifconfig`查看连接名称，此处显示为`enp7s0`（一般是eth0）.
+先用网线连接板子和电脑，由于使用的是Ubuntu16.04LTS，所以先在终端输入`ifconfig`查看连接名称，此处显示为`enp7s0`（一般是eth0）。
 
-输入`sudo gedit /etc/network/interfaces`，编辑相应文件(此处以名称enp7s0为例)，替换为
+输入
+```
+sudo gedit /etc/network/interfaces
+```
+编辑相应文件(此处以名称enp7s0为例)，替换为
 
 > auto lo enp7s0
 >
@@ -19,7 +23,11 @@
 >
 >    netmask 255.255.255.0
 
-最后输入`sudo /etc/init.d/networking restart`重启网络.
+最后输入
+```
+sudo /etc/init.d/networking restart
+```
+重启网络。
 
 ### 三、连接Jupyter Notebook
 
